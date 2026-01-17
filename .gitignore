@@ -1,0 +1,80 @@
+###############################
+# .NET 8 Worker Service
+###############################
+
+# Builds / Compilados
+bin/
+obj/
+[Bb]uild/
+[Ll]ogs/
+
+# Publicaciones
+publish/
+*.pubxml
+*.pubxml.user
+
+# Archivos de usuario (IDE)
+*.user
+*.suo
+*.userosscache
+*.rsuser
+*.sln.docstates
+
+# Archivos generados de proyecto
+*.csproj.user
+*.csproj.FileListAbsolute.txt
+
+# Archivos de configuracion
+appsettings.Production.json
+appsettings.Development.json
+
+# Debug / Perfilado
+*.pidb
+*.svclog
+*.vsp
+*.vspx
+
+###############################
+# IDEs
+###############################
+
+# Visual Studio
+.vs/
+
+# VSCode
+.vscode/
+.history/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+###############################
+# Sistemas Operativos
+###############################
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux / WSL / temporales
+*~
+.cache/
+*.out
+*.swp
+
+###############################
+# Paquetes / Dependencias
+###############################
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+*.nuspec
